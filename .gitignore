@@ -1,0 +1,11 @@
+.env
+__pycache__/
+lib/
+.DS_Store
+.venv/
+.uv-cache/
+
+# Runtime SQLite database (auto-recreated by the chat UI on startup)
+*.db
+*.db-shm
+*.db-wal

@@ -1,0 +1,14 @@
+[project]
+name = "policy-rag-chat"
+version = "0.1.0"
+description = "Policy RAG chat UI (Flask + SSE UI for a CrewAI AMP flow)"
+requires-python = ">=3.13.12"
+dependencies = [
+    "flask>=3.0",
+    "python-dotenv>=1.0",
+    "requests>=2.32.5",
+    "gunicorn>=22.0",
+]
+
+[tool.uv]
+package = false
